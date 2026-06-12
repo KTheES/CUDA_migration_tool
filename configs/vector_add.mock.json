@@ -1,0 +1,18 @@
+{
+  "backend": "mock",
+  "source": "examples/vector_add/vector_add.cu",
+  "build_dir": "build/vector_add_mock",
+  "output_dir": "reports/vector_add_mock",
+  "executable_name": "vector_add",
+  "defines": {
+    "BLOCK_SIZE": [64, 128, 256, 512],
+    "UNROLL": [1, 2, 4]
+  },
+  "compiler_flag_sets": [
+    ["-O2"],
+    ["-O3"],
+    ["-O3", "--use_fast_math"]
+  ],
+  "benchmark_repeats": 5,
+  "timeout_seconds": 30
+}

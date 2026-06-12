@@ -1,0 +1,71 @@
+{
+  "project": ".",
+  "target_gpu": "RTX 4090",
+  "analysis": {
+    "root": ".",
+    "source_count": 1,
+    "kernel_count": 1,
+    "sources": [
+      {
+        "source": "examples\\vector_add\\vector_add.cu",
+        "kernel_count": 1,
+        "kernels": [
+          {
+            "name": "vector_add_kernel",
+            "line": 26,
+            "pattern": "generic",
+            "shared_memory": false,
+            "barriers": 0,
+            "memory_access_arrays": [
+              "a",
+              "b",
+              "c"
+            ],
+            "reduction_detected": false,
+            "matrix_multiplication_detected": false,
+            "warp_divergence_risk": "low",
+            "occupancy_risk": "low",
+            "recommendations": [
+              "Check coalescing and consider shared-memory tiling for repeated global reads."
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "patterns": {
+        "generic": 1
+      },
+      "high_occupancy_risk": [],
+      "divergence_risk": []
+    }
+  },
+  "knowledge": {
+    "gpu": "RTX 4090",
+    "knowledge": {
+      "architecture": "Ada Lovelace",
+      "starting_block_sizes": [
+        128,
+        256,
+        512
+      ],
+      "notes": [
+        "Large L2 cache can change memory-bound tuning results."
+      ]
+    },
+    "found": true
+  },
+  "plan": {
+    "target_gpu": "RTX 4090",
+    "step_count": 2,
+    "steps": [
+      "Use `RTX 4090` knowledge-base defaults for the first tuning space.",
+      "Kernel `vector_add_kernel`: run parameter tuning and keep only validation-passing variants."
+    ]
+  },
+  "tuning": {
+    "variant_count": 36,
+    "best": null,
+    "report_path": "C:\\projectCUDA\\reports\\vector_add\\summary.md"
+  }
+}

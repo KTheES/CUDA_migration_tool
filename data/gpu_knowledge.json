@@ -1,0 +1,27 @@
+{
+  "RTX 3080": {
+    "architecture": "Ampere",
+    "starting_block_sizes": [128, 256, 512],
+    "notes": ["Benchmark memory coalescing and occupancy tradeoffs."]
+  },
+  "RTX 4090": {
+    "architecture": "Ada Lovelace",
+    "starting_block_sizes": [128, 256, 512],
+    "notes": ["Large L2 cache can change memory-bound tuning results."]
+  },
+  "A100": {
+    "architecture": "Ampere",
+    "starting_block_sizes": [128, 256, 512],
+    "notes": ["Consider Tensor Core and cp.async paths for matrix workloads."]
+  },
+  "H100": {
+    "architecture": "Hopper",
+    "starting_block_sizes": [128, 256, 512],
+    "notes": ["Consider TMA and warp-group MMA for advanced kernels."]
+  },
+  "B100": {
+    "architecture": "Blackwell",
+    "starting_block_sizes": [128, 256, 512],
+    "notes": ["Treat as an evolving target and verify with hardware metrics."]
+  }
+}
