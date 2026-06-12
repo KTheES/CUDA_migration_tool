@@ -1,0 +1,942 @@
+{
+  "best": {
+    "label": "v026_BLOCK_SIZE256_UNROLL4_flags94f4fa13",
+    "backend": "mock",
+    "defines": {
+      "BLOCK_SIZE": "256",
+      "UNROLL": "4"
+    },
+    "compiler_flags": [
+      "-O3",
+      "--use_fast_math"
+    ],
+    "compile_ok": true,
+    "run_ok": true,
+    "validation_passed": true,
+    "elapsed_samples_ms": [
+      0.99231,
+      0.99031,
+      0.98831,
+      0.98631,
+      0.98431
+    ],
+    "mean_ms": 0.98831,
+    "checksum": 3145728.0,
+    "error": null,
+    "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v026_BLOCK_SIZE256_UNROLL4_flags94f4fa13.exe"
+  },
+  "results": [
+    {
+      "label": "v000_BLOCK_SIZE64_UNROLL1_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.476375,
+        1.493375,
+        1.491375,
+        1.489375,
+        1.487375
+      ],
+      "mean_ms": 1.487575,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v000_BLOCK_SIZE64_UNROLL1_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v001_BLOCK_SIZE64_UNROLL1_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.386469,
+        1.384469,
+        1.382469,
+        1.380469,
+        1.378469
+      ],
+      "mean_ms": 1.382469,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v001_BLOCK_SIZE64_UNROLL1_flags41db216f.exe"
+    },
+    {
+      "label": "v002_BLOCK_SIZE64_UNROLL1_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.337055,
+        1.335055,
+        1.333055,
+        1.331055,
+        1.348055
+      ],
+      "mean_ms": 1.3368550000000001,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v002_BLOCK_SIZE64_UNROLL1_flags94f4fa13.exe"
+    },
+    {
+      "label": "v003_BLOCK_SIZE64_UNROLL2_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.367625,
+        1.365625,
+        1.363625,
+        1.361625,
+        1.359625
+      ],
+      "mean_ms": 1.363625,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v003_BLOCK_SIZE64_UNROLL2_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v004_BLOCK_SIZE64_UNROLL2_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.267031,
+        1.265031,
+        1.263031,
+        1.261031,
+        1.278031
+      ],
+      "mean_ms": 1.266831,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v004_BLOCK_SIZE64_UNROLL2_flags41db216f.exe"
+    },
+    {
+      "label": "v005_BLOCK_SIZE64_UNROLL2_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.23993,
+        1.23793,
+        1.23593,
+        1.23393,
+        1.23193
+      ],
+      "mean_ms": 1.23593,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v005_BLOCK_SIZE64_UNROLL2_flags94f4fa13.exe"
+    },
+    {
+      "label": "v006_BLOCK_SIZE64_UNROLL4_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.31525,
+        1.31325,
+        1.31125,
+        1.30925,
+        1.30725
+      ],
+      "mean_ms": 1.31125,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v006_BLOCK_SIZE64_UNROLL4_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v007_BLOCK_SIZE64_UNROLL4_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.218813,
+        1.216813,
+        1.214813,
+        1.212813,
+        1.210813
+      ],
+      "mean_ms": 1.214813,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v007_BLOCK_SIZE64_UNROLL4_flags41db216f.exe"
+    },
+    {
+      "label": "v008_BLOCK_SIZE64_UNROLL4_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "64",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.174368,
+        1.172368,
+        1.170368,
+        1.187368,
+        1.185368
+      ],
+      "mean_ms": 1.1779680000000001,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v008_BLOCK_SIZE64_UNROLL4_flags94f4fa13.exe"
+    },
+    {
+      "label": "v009_BLOCK_SIZE128_UNROLL1_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.40025,
+        1.39825,
+        1.41525,
+        1.41325,
+        1.41125
+      ],
+      "mean_ms": 1.4076499999999998,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v009_BLOCK_SIZE128_UNROLL1_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v010_BLOCK_SIZE128_UNROLL1_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.298813,
+        1.315813,
+        1.313813,
+        1.311813,
+        1.309813
+      ],
+      "mean_ms": 1.310013,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v010_BLOCK_SIZE128_UNROLL1_flags41db216f.exe"
+    },
+    {
+      "label": "v011_BLOCK_SIZE128_UNROLL1_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.273578,
+        1.271578,
+        1.269578,
+        1.267578,
+        1.265578
+      ],
+      "mean_ms": 1.269578,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v011_BLOCK_SIZE128_UNROLL1_flags94f4fa13.exe"
+    },
+    {
+      "label": "v012_BLOCK_SIZE128_UNROLL2_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.28675,
+        1.28475,
+        1.30175,
+        1.29975,
+        1.29775
+      ],
+      "mean_ms": 1.29415,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v012_BLOCK_SIZE128_UNROLL2_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v013_BLOCK_SIZE128_UNROLL2_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.194188,
+        1.211188,
+        1.209188,
+        1.207188,
+        1.205188
+      ],
+      "mean_ms": 1.205388,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v013_BLOCK_SIZE128_UNROLL2_flags41db216f.exe"
+    },
+    {
+      "label": "v014_BLOCK_SIZE128_UNROLL2_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.172092,
+        1.170092,
+        1.168092,
+        1.166092,
+        1.164092
+      ],
+      "mean_ms": 1.168092,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v014_BLOCK_SIZE128_UNROLL2_flags94f4fa13.exe"
+    },
+    {
+      "label": "v015_BLOCK_SIZE128_UNROLL4_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.2465,
+        1.2445,
+        1.2425,
+        1.2405,
+        1.2385
+      ],
+      "mean_ms": 1.2425,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v015_BLOCK_SIZE128_UNROLL4_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v016_BLOCK_SIZE128_UNROLL4_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.157875,
+        1.155875,
+        1.153875,
+        1.151875,
+        1.149875
+      ],
+      "mean_ms": 1.153875,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v016_BLOCK_SIZE128_UNROLL4_flags41db216f.exe"
+    },
+    {
+      "label": "v017_BLOCK_SIZE128_UNROLL4_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "128",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.118349,
+        1.116349,
+        1.114349,
+        1.112349,
+        1.110349
+      ],
+      "mean_ms": 1.114349,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v017_BLOCK_SIZE128_UNROLL4_flags94f4fa13.exe"
+    },
+    {
+      "label": "v018_BLOCK_SIZE256_UNROLL1_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.242,
+        1.259,
+        1.257,
+        1.255,
+        1.253
+      ],
+      "mean_ms": 1.2532,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v018_BLOCK_SIZE256_UNROLL1_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v019_BLOCK_SIZE256_UNROLL1_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.1715,
+        1.1695,
+        1.1675,
+        1.1655,
+        1.1635
+      ],
+      "mean_ms": 1.1675,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v019_BLOCK_SIZE256_UNROLL1_flags41db216f.exe"
+    },
+    {
+      "label": "v020_BLOCK_SIZE256_UNROLL1_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.130625,
+        1.128625,
+        1.126625,
+        1.124625,
+        1.122625
+      ],
+      "mean_ms": 1.126625,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v020_BLOCK_SIZE256_UNROLL1_flags94f4fa13.exe"
+    },
+    {
+      "label": "v021_BLOCK_SIZE256_UNROLL2_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.141,
+        1.158,
+        1.156,
+        1.154,
+        1.152
+      ],
+      "mean_ms": 1.1522,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v021_BLOCK_SIZE256_UNROLL2_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v022_BLOCK_SIZE256_UNROLL2_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.0775,
+        1.0755,
+        1.0735,
+        1.0715,
+        1.0695
+      ],
+      "mean_ms": 1.0735,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v022_BLOCK_SIZE256_UNROLL2_flags41db216f.exe"
+    },
+    {
+      "label": "v023_BLOCK_SIZE256_UNROLL2_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.040415,
+        1.038415,
+        1.036415,
+        1.034415,
+        1.032415
+      ],
+      "mean_ms": 1.036415,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v023_BLOCK_SIZE256_UNROLL2_flags94f4fa13.exe"
+    },
+    {
+      "label": "v024_BLOCK_SIZE256_UNROLL4_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.107,
+        1.105,
+        1.103,
+        1.101,
+        1.099
+      ],
+      "mean_ms": 1.103,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v024_BLOCK_SIZE256_UNROLL4_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v025_BLOCK_SIZE256_UNROLL4_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.028,
+        1.026,
+        1.024,
+        1.022,
+        1.02
+      ],
+      "mean_ms": 1.024,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v025_BLOCK_SIZE256_UNROLL4_flags41db216f.exe"
+    },
+    {
+      "label": "v026_BLOCK_SIZE256_UNROLL4_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "256",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        0.99231,
+        0.99031,
+        0.98831,
+        0.98631,
+        0.98431
+      ],
+      "mean_ms": 0.98831,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v026_BLOCK_SIZE256_UNROLL4_flags94f4fa13.exe"
+    },
+    {
+      "label": "v027_BLOCK_SIZE512_UNROLL1_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.5645,
+        1.5625,
+        1.5605,
+        1.5585,
+        1.5565
+      ],
+      "mean_ms": 1.5605,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v027_BLOCK_SIZE512_UNROLL1_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v028_BLOCK_SIZE512_UNROLL1_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.453125,
+        1.451125,
+        1.449125,
+        1.447125,
+        1.445125
+      ],
+      "mean_ms": 1.449125,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v028_BLOCK_SIZE512_UNROLL1_flags41db216f.exe"
+    },
+    {
+      "label": "v029_BLOCK_SIZE512_UNROLL1_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "1"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.404531,
+        1.402531,
+        1.400531,
+        1.417531,
+        1.415531
+      ],
+      "mean_ms": 1.408131,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v029_BLOCK_SIZE512_UNROLL1_flags94f4fa13.exe"
+    },
+    {
+      "label": "v030_BLOCK_SIZE512_UNROLL2_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.4385,
+        1.4365,
+        1.4345,
+        1.4325,
+        1.4305
+      ],
+      "mean_ms": 1.4345,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v030_BLOCK_SIZE512_UNROLL2_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v031_BLOCK_SIZE512_UNROLL2_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.335875,
+        1.333875,
+        1.331875,
+        1.329875,
+        1.327875
+      ],
+      "mean_ms": 1.331875,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v031_BLOCK_SIZE512_UNROLL2_flags41db216f.exe"
+    },
+    {
+      "label": "v032_BLOCK_SIZE512_UNROLL2_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "2"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.290769,
+        1.288769,
+        1.305769,
+        1.303769,
+        1.301769
+      ],
+      "mean_ms": 1.2981690000000001,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v032_BLOCK_SIZE512_UNROLL2_flags94f4fa13.exe"
+    },
+    {
+      "label": "v033_BLOCK_SIZE512_UNROLL4_flagsde7f63e3",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O2"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.373,
+        1.371,
+        1.369,
+        1.367,
+        1.384
+      ],
+      "mean_ms": 1.3728,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v033_BLOCK_SIZE512_UNROLL4_flagsde7f63e3.exe"
+    },
+    {
+      "label": "v034_BLOCK_SIZE512_UNROLL4_flags41db216f",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.27475,
+        1.27275,
+        1.27075,
+        1.28775,
+        1.28575
+      ],
+      "mean_ms": 1.27835,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v034_BLOCK_SIZE512_UNROLL4_flags41db216f.exe"
+    },
+    {
+      "label": "v035_BLOCK_SIZE512_UNROLL4_flags94f4fa13",
+      "backend": "mock",
+      "defines": {
+        "BLOCK_SIZE": "512",
+        "UNROLL": "4"
+      },
+      "compiler_flags": [
+        "-O3",
+        "--use_fast_math"
+      ],
+      "compile_ok": true,
+      "run_ok": true,
+      "validation_passed": true,
+      "elapsed_samples_ms": [
+        1.231388,
+        1.248387,
+        1.246387,
+        1.244387,
+        1.242387
+      ],
+      "mean_ms": 1.2425871999999998,
+      "checksum": 3145728.0,
+      "error": null,
+      "executable": "C:\\projectCUDA\\build\\vector_add\\vector_add_v035_BLOCK_SIZE512_UNROLL4_flags94f4fa13.exe"
+    }
+  ]
+}
